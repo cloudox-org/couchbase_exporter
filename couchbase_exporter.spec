@@ -4,8 +4,8 @@
 
 Name: couchbase_exporter
 Version: 0.9.6
-Release: 2%{?dist}
-Summary: Prometheus exporter for Couchbase server metrics.
+Release: 3%{?dist}
+Summary: Prometheus exporter for Couchbase Server metrics
 License: ASL 2.0
 URL:     https://github.com/blakelead/couchbase_exporter
 
@@ -18,7 +18,7 @@ Source3: %{name}.yml
 Requires(pre): shadow-utils
 
 %description
-Prometheus exporter for Couchbase server metrics.
+Prometheus exporter for Couchbase Server metrics.
 
 %prep
 %setup -q -D -c %{name}-%{version}-linux-amd64
@@ -60,5 +60,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Mon Apr 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.9.6
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.9.6-3
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Mon Apr 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.9.6-2
 - Initial packaging for the 0.9.6 branch
